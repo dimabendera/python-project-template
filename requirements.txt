@@ -1,0 +1,17 @@
+pika
+tqdm
+backoff
+cornac
+fastapi
+numpy
+papermill
+pydantic
+retrying
+tqdm
+ujson
+uvicorn
+requests
+redis
+attributedict
+hydra-core
+omegaconf

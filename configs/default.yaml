@@ -1,0 +1,5 @@
+defaults:
+  - api: default
+  - logging: default
+  - redis: default
+
